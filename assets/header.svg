@@ -1,0 +1,55 @@
+<svg width="1000" height="220" viewBox="0 0 1000 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1000" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0D10"/>
+      <stop offset="55%" stop-color="#151A20"/>
+      <stop offset="100%" stop-color="#0B0D10"/>
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="0.78" cy="0.35" r="0.45">
+      <stop offset="0%" stop-color="#C6A15B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B0D10" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#242B33" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="220" rx="8" fill="url(#bgGrad)"/>
+  <rect width="1000" height="220" rx="8" fill="url(#grid)" opacity="0.55"/>
+  <rect width="1000" height="220" rx="8" fill="url(#goldGlow)"/>
+  <rect x="1" y="1" width="998" height="218" rx="8" stroke="#242B33" stroke-width="1.5"/>
+
+  <!-- Tactical Corner Brackets -->
+  <path d="M18 38 V18 H38" stroke="#C6A15B" stroke-width="2.5"/>
+  <path d="M962 18 H982 V38" stroke="#C6A15B" stroke-width="2.5"/>
+  <path d="M18 182 V202 H38" stroke="#C6A15B" stroke-width="2.5"/>
+  <path d="M962 202 H982 V182" stroke="#C6A15B" stroke-width="2.5"/>
+
+  <!-- Top HUD Metadata -->
+  <circle cx="52" cy="48" r="4" fill="#75B88A"/>
+  <text x="66" y="52" fill="#A6B0BA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2">
+    // OPERATOR DOSSIER · ID SRV-2026 · STATUS: ONLINE
+  </text>
+  <text x="948" y="52" text-anchor="end" fill="#C6A15B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2">
+    NANDYAL, IN
+  </text>
+
+  <!-- Main Title -->
+  <text x="50" y="112" fill="#E9EDF1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="40" font-weight="800" letter-spacing="2">
+    SUDINESH REDDY VULUVALA
+  </text>
+
+  <!-- Subtitle -->
+  <text x="50" y="144" fill="#C6A15B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="600" letter-spacing="1.8">
+    PYTHON DEVELOPER  |  FULL STACK DEVELOPER  |  CYBERSECURITY &amp; APPLIED ML
+  </text>
+
+  <!-- Divider -->
+  <line x1="50" y1="166" x2="950" y2="166" stroke="#242B33" stroke-width="1"/>
+  <rect x="50" y="165" width="140" height="2" fill="#C6A15B"/>
+
+  <!-- Bottom HUD Strip -->
+  <text x="50" y="190" fill="#A6B0BA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.2">
+    B.TECH CSE (2022–2026) · 08 MISSIONS · 05 INTERNSHIPS · 13 CERTIFICATIONS
+  </text>
+</svg>
